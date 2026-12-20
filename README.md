@@ -1,67 +1,25 @@
-## Hi there 👋
+# Hi, I'm Darius Dolha
 
-🎓 I am a **3th year Computer Science student at the Polytechnic University of Timișoara**, with international experience through exchange semesters at the University of Stuttgart (Germany) and the University of Bremen (Germany). 
+I'm a fourth-year computer science student at Politehnica University of Timișoara. I build simulations and embedded systems to explore how machines respond to their surroundings, from an aircraft approaching a runway to a robot navigating underwater.
 
-I am passionate about systems, robotics, and applied machine learning, and I enjoy building projects that combine software with real-world systems.
+I've also studied in Germany on exchange at the University of Stuttgart and the University of Bremen.
 
----
+## Selected projects
 
-## 🚀 Projects
+### [Autonomous aircraft landing](https://github.com/darius1904/Flight-Simulation-for-Reinforcement-Learning)
 
-### ✈️ Reinforcement Learning Flight Simulation 
-**Tech:** Python, Gymnasium, JSBSim, NumPy  
-- Built RL environments for autonomous aircraft landing  
-- Reduced training convergence time by ~35% via reward shaping  
-- Benchmarked physics synchronization for simulation robustness  
+I built a Gymnasium environment in Python using JSBSim flight dynamics to train a reinforcement learning agent. One challenge was getting the agent to land safely instead of simply reaching the ground quickly. I adjusted the reward function to penalize steep dives and encourage smooth control through touchdown and braking.
 
----
+### [Deepblue underwater robotics](https://github.com/darius1904/Deepblue-Maker-Underwater-Robots)
 
-### 🧠 Tiny RISC-V Processor Implementation 
-**Tech:** Verilog, RISC-V, Assembly  
-- Designed a 32-bit RV32I/M processor (ALU, decoder, memory interface)  
-- Built a custom assembler with virtual syscalls  
-- Verified functionality across full instruction benchmarks  
+I developed an STM32 control system that combines readings from multiple sensors and deployed a YOLO model for onboard object detection. I also designed the robot's propulsion components and sensor housings in CAD.
 
----
+### [Tiny RISC-V](https://github.com/darius1904/tiny-risc-v)
 
-### 🌍 Procedural Terrain & Erosion Simulation 
-**Tech:** Python, Rhino, Grasshopper  
-- Generated high-resolution 3D terrain using erosion algorithms  
-- Optimized meshes for digital fabrication and 3D printing  
+I worked on a 32-bit RISC-V processor and its software tools. The repository includes a C++ instruction set simulator and example programs for exploring how the processor executes instructions and accesses memory.
 
----
+### [Procedural terrain and erosion](https://github.com/darius1904/computational-design)
 
-### 🤖 Underwater Robotics Project
-**Tech:** STM32, CAD, YOLO (Computer Vision)  
-- Developed embedded control system with sensor fusion  
-- Deployed YOLO model on edge hardware for marine detection  
-- Designed propulsion and sensor housing components  
+I used Python, Rhino, and Grasshopper to simulate erosion on 3D terrain, then optimized the resulting meshes for 3D printing.
 
----
-
-### 🌦️ Command-Line Weather App
-**Tech:** Python  
-- CLI tool for real-time weather data using OpenWeatherMap API  
-- Focus on clean formatting and usability  
-
----
-
-
-## 📊 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darius1904&layout=compact&theme=tokyonight)
-
-<!--
-**darius1904/darius1904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[View all repositories](https://github.com/darius1904?tab=repositories)
